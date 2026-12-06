@@ -1,0 +1,25 @@
+[2026-11-20 09:12:01] INFO  Starting MyMedicine web server on port 8000
+[2026-11-20 09:12:03] INFO  Database connected: postgres://admin:MyM3d!cine2026@localhost:5432/mymedicine
+[2026-11-20 09:12:05] DEBUG Loading settings from /home/rehman/my-medicine/.env
+[2026-11-20 09:12:07] INFO  DEBUG = True (development mode)
+[2026-11-20 09:13:10] INFO  New user registered: ali.raza@example.com
+[2026-11-20 09:14:22] WARNING Password reset requested for sara.khan@example.com
+[2026-11-20 09:15:44] ERROR Login failed for user admin - password=admin123
+[2026-11-20 09:16:02] INFO  SMS sent to 0300-1234567: Your order has been dispatched.
+[2026-11-20 09:17:31] DEBUG API key in use: sk-FAKE1234567890abcdef1234567890ab
+[2026-11-20 09:18:10] INFO  Order #1042 placed by 0345-7654321
+[2026-11-20 09:19:55] INFO  Payment received via Easypaisa from +92 300 1234567
+[2026-11-20 09:20:12] DEBUG CNIC verified for delivery: 35202-1234567-1
+[2026-11-20 09:21:03] INFO  Cache cleared successfully.
+[2026-11-20 09:22:47] ERROR Stripe webhook failed - api_key=sk_live_FAKE0000111122223333
+[2026-11-20 09:23:19] INFO  Admin login from 192.168.1.10
+[2026-11-20 09:24:50] WARNING Suspicious login attempt - user: test@example.com
+[2026-11-20 09:25:31] DEBUG AWS backup started - key AKIAFAKE1234567890AB
+[2026-11-20 09:26:08] INFO  Email sent to customer: noor.fatima@example.com
+[2026-11-20 09:27:44] ERROR Database connection lost, retrying...
+[2026-11-20 09:28:15] INFO  Password changed for user rehman - pwd=MyM3d!cine2026
+[2026-11-20 09:29:02] DEBUG Token refreshed: token=ghp_FAKEabcdef1234567890
+[2026-11-20 09:30:19] INFO  Daily backup completed at 09:30 PKT
+[2026-11-20 09:31:40] INFO  Card payment attempted: 4111 1111 1111 1111
+[2026-11-20 09:32:05] INFO  Server health check OK - uptime 99.9%
+[2026-11-20 09:33:27] DEBUG -----BEGIN RSA PRIVATE KEY----- found in config backup
