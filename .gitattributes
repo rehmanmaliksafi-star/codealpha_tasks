@@ -1,0 +1,4 @@
+# GitHub Linguist: keep Python as the repo's main language.
+# Documentation and sample data are not code.
+*.md linguist-documentation
+*.txt linguist-documentation
